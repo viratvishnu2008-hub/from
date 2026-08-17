@@ -1,0 +1,31 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-right: 10px;
+        }
+        input {
+            margin-bottom: 10px;
+            background-color: white;
+        }
+       button {
+            padding: 5px 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        h1{
+            color: #79f20fde;
+        }
+    div {
+            margin-bottom: 10px;
+            background-color: #f2f2f2;
+            width: 400px;
+        }
